@@ -310,5 +310,10 @@
   {"name": "Recorded Future", "type": "greenhouse", "key": "recordedfuture"},
   {"name": "polymarket", "type": "ashby", "key": "polymarket"},
   {"name": "sellfire", "type": "ashby", "key": "sellfire"},
-  {"name": "thndr", "type": "ashby", "key": "thndr"}
+  {"name": "thndr", "type": "ashby", "key": "thndr"},
+  {"name": "Olsson", "type": "greenhouse", "key": "olsson"},
+  {"name": "gt-hq", "type": "ashby", "key": "gt-hq"},
+  {"name": "justplay-gmbh", "type": "ashby", "key": "justplay-gmbh"},
+  {"name": "lumbra", "type": "ashby", "key": "lumbra"},
+  {"name": "runna", "type": "ashby", "key": "runna"}
 ]
