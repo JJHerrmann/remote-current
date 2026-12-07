@@ -315,5 +315,16 @@
   {"name": "gt-hq", "type": "ashby", "key": "gt-hq"},
   {"name": "justplay-gmbh", "type": "ashby", "key": "justplay-gmbh"},
   {"name": "lumbra", "type": "ashby", "key": "lumbra"},
-  {"name": "runna", "type": "ashby", "key": "runna"}
+  {"name": "runna", "type": "ashby", "key": "runna"},
+  {"name": "Dropzone AI", "type": "greenhouse", "key": "dropzoneai"},
+  {"name": "PayPay", "type": "greenhouse", "key": "paypay"},
+  {"name": "VML", "type": "greenhouse", "key": "wundermanthompson"},
+  {"name": "getmidas", "type": "lever", "key": "getmidas"},
+  {"name": "grailbio", "type": "lever", "key": "grailbio"},
+  {"name": "purplelandmgmt", "type": "lever", "key": "purplelandmgmt"},
+  {"name": "generatorhealth", "type": "ashby", "key": "generatorhealth"},
+  {"name": "letta", "type": "ashby", "key": "letta"},
+  {"name": "medraai", "type": "ashby", "key": "medraai"},
+  {"name": "teton", "type": "ashby", "key": "teton"},
+  {"name": "whippy", "type": "ashby", "key": "whippy"}
 ]
