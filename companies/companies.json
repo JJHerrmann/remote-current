@@ -326,5 +326,11 @@
   {"name": "letta", "type": "ashby", "key": "letta"},
   {"name": "medraai", "type": "ashby", "key": "medraai"},
   {"name": "teton", "type": "ashby", "key": "teton"},
-  {"name": "whippy", "type": "ashby", "key": "whippy"}
+  {"name": "whippy", "type": "ashby", "key": "whippy"},
+  {"name": "Backblaze External Website", "type": "greenhouse", "key": "backblaze"},
+  {"name": "Lyft AV Depot", "type": "greenhouse", "key": "lyft-av-depot"},
+  {"name": "Podium", "type": "greenhouse", "key": "podium81"},
+  {"name": "Take-Two Interactive Software, Inc.", "type": "greenhouse", "key": "taketwo"},
+  {"name": "offchainlabs", "type": "lever", "key": "offchainlabs"},
+  {"name": "casium", "type": "ashby", "key": "casium"}
 ]
