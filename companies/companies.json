@@ -332,5 +332,8 @@
   {"name": "Podium", "type": "greenhouse", "key": "podium81"},
   {"name": "Take-Two Interactive Software, Inc.", "type": "greenhouse", "key": "taketwo"},
   {"name": "offchainlabs", "type": "lever", "key": "offchainlabs"},
-  {"name": "casium", "type": "ashby", "key": "casium"}
+  {"name": "casium", "type": "ashby", "key": "casium"},
+  {"name": "Voyager Technologies, Inc.", "type": "greenhouse", "key": "voyagertechnologiesinc"},
+  {"name": "Waymo", "type": "greenhouse", "key": "waymo"},
+  {"name": "waabi", "type": "lever", "key": "waabi"}
 ]
