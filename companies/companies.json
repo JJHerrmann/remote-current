@@ -335,5 +335,11 @@
   {"name": "casium", "type": "ashby", "key": "casium"},
   {"name": "Voyager Technologies, Inc.", "type": "greenhouse", "key": "voyagertechnologiesinc"},
   {"name": "Waymo", "type": "greenhouse", "key": "waymo"},
-  {"name": "waabi", "type": "lever", "key": "waabi"}
+  {"name": "waabi", "type": "lever", "key": "waabi"},
+  {"name": "Astera Labs", "type": "greenhouse", "key": "asteralabs"},
+  {"name": "NinjaOne", "type": "greenhouse", "key": "ninjaone"},
+  {"name": "Offshore Launch", "type": "greenhouse", "key": "offshorelaunch"},
+  {"name": "blue", "type": "lever", "key": "blue"},
+  {"name": "e-source", "type": "ashby", "key": "e-source"},
+  {"name": "workyard", "type": "ashby", "key": "workyard"}
 ]
